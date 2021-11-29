@@ -1,5 +1,6 @@
 ## 가능
 + user의 private 를 organization 에서 fork
++ organization에서 새로 repository를 만들 떄, user의 private repository에서 import 할 수 있다.  
 
 ## 제한
 + organization의 private repository는 wiki를 사용할 수 없다.

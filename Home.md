@@ -1,3 +1,7 @@
+## 유지  
+최소한 한명의 owner가 존재한다면 organization은 유지된다. 
+마지막 owner는 organization을 나갈 수 없다. 
+
 ## 가능
 + user의 public 을 organization 에서 fork
 + organization에서 새로 repository를 만들 떄, user의 private repository에서 import 할 수 있다. 
